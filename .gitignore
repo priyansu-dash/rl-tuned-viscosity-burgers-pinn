@@ -1,0 +1,8 @@
+figures/
+logs/
+paper/
+presentation/
+results/
+*.dat
+__pycache__/
+.ipynb_checkpoints/
